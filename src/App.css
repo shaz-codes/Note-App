@@ -1,0 +1,107 @@
+header {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0 10px;
+	position: absolute;
+	top: 0;
+	width: 100%;
+}
+header ul {
+	display: flex;
+	list-style: none;
+	gap: 10px;
+}
+.noter {
+	width: 60%;
+	height: 130px;
+	/* border: 1px solid pink; */
+	transition: width 100ms ease-in-out, height 500ms ease-in-out;
+	border-radius: 12px;
+	/* overflow: hidden; */
+	position: relative;
+	display: flex;
+	flex-direction: column;
+}
+.wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+.noter textarea {
+	height: calc(100% - 60px);
+	width: 100%;
+	/* overflow-y: hidden; */
+	appearance: none;
+	outline: 0;
+	border: 1px solid pink;
+	resize: none;
+	border-top: 0;
+	border-radius: 0 0 10px 10px;
+	flex-grow: 1;
+}
+.noter textarea::-webkit-scrollbar {
+	width: 0;
+}
+footer {
+	/* position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0; */
+	text-align: center;
+	background-color: black;
+	color: white;
+	padding: 40px 0;
+	height: 80px;
+}
+.noter input {
+	appearance: none;
+	border: 1px solid pink;
+	outline: 0;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.319);
+	width: 100%;
+	font-size: 24px;
+	border-radius: 10px 10px 0 0;
+	height: 30px;
+	padding: 3px;
+}
+.noter button:has(:not(.submit)) {
+	height: 20px;
+	width: 20px;
+	padding: 0;
+	appearance: none;
+	outline: 0;
+	border: 0;
+	background-color: transparent;
+	position: absolute;
+	bottom: 45px;
+	right: 10px;
+	& img {
+		height: 100%;
+		width: 100%;
+	}
+}
+.submit,
+.del {
+	appearance: none;
+	outline: 0;
+	border: 0;
+	background-color: black;
+	color: white;
+	border-radius: 8px;
+	padding: 3px 5px;
+	align-self: flex-end;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+.in:active {
+	background-color: black;
+}
+.del {
+	background-color: red;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+}
